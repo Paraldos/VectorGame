@@ -1,43 +1,43 @@
 [gd_scene load_steps=17 format=3 uid="uid://dabowjnldpdcy"]
 
-[ext_resource type="Texture2D" uid="uid://kyu0s8hgspcj" path="res://assets/charackters/charackter.svg" id="1_bxg3b"]
-[ext_resource type="Script" uid="uid://bq8ixm15ul1pu" path="res://charackters/character_template.gd" id="1_konc6"]
-[ext_resource type="Texture2D" uid="uid://dc17y7kihqthk" path="res://assets/UI.svg" id="2_mvclb"]
+[ext_resource type="Script" uid="uid://bq8ixm15ul1pu" path="res://displays/template/display_template.gd" id="1_c4f4f"]
+[ext_resource type="Texture2D" uid="uid://kyu0s8hgspcj" path="res://assets/charackters/charackter.svg" id="2_bary3"]
+[ext_resource type="Texture2D" uid="uid://dc17y7kihqthk" path="res://assets/UI.svg" id="3_hj7et"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_bxg3b"]
-atlas = ExtResource("1_bxg3b")
+atlas = ExtResource("2_bary3")
 region = Rect2(32, 1768, 880, 240)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ppyx1"]
-atlas = ExtResource("1_bxg3b")
+atlas = ExtResource("2_bary3")
 region = Rect2(72, 72, 256, 440)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_85qyc"]
-atlas = ExtResource("1_bxg3b")
+atlas = ExtResource("2_bary3")
 region = Rect2(1128, 16, 312, 960)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_7msas"]
-atlas = ExtResource("1_bxg3b")
+atlas = ExtResource("2_bary3")
 region = Rect2(448, 1432, 272, 288)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_g4b6n"]
-atlas = ExtResource("1_bxg3b")
+atlas = ExtResource("2_bary3")
 region = Rect2(752, 1432, 272, 288)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_xygkr"]
-atlas = ExtResource("1_bxg3b")
+atlas = ExtResource("2_bary3")
 region = Rect2(448, 600, 576, 352)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ucudy"]
-atlas = ExtResource("1_bxg3b")
+atlas = ExtResource("2_bary3")
 region = Rect2(448, 976, 576, 448)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_gl3ft"]
-atlas = ExtResource("1_bxg3b")
+atlas = ExtResource("2_bary3")
 region = Rect2(408, 32, 656, 536)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_sd4at"]
-atlas = ExtResource("1_bxg3b")
+atlas = ExtResource("2_bary3")
 region = Rect2(1056, 1016, 472, 488)
 
 [sub_resource type="Animation" id="Animation_konc6"]
@@ -78,12 +78,12 @@ _data = {
 }
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_konc6"]
-atlas = ExtResource("2_mvclb")
+atlas = ExtResource("3_hj7et")
 region = Rect2(224, 8, 192, 392)
 
 [node name="Charakter" type="Node2D"]
 scale = Vector2(0.15, 0.15)
-script = ExtResource("1_konc6")
+script = ExtResource("1_c4f4f")
 
 [node name="Sprites" type="Node2D" parent="."]
 
@@ -163,6 +163,7 @@ offset_left = -426.66666
 offset_top = -426.66666
 offset_right = 426.66666
 offset_bottom = 853.3334
+focus_mode = 0
 flat = true
 
 [connection signal="mouse_entered" from="Button" to="." method="_on_button_mouse_entered"]

@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://c7ot66mbdouvt"]
+
+[ext_resource type="Script" uid="uid://dc5wmq2s27ij3" path="res://globals/character_manager/character.gd" id="1_cnoye"]
+[ext_resource type="PackedScene" uid="uid://dcjan7d1i3xe2" path="res://displays/man_at_arms.tscn" id="2_e077i"]
+
+[node name="CharacterManager" type="Node"]
+
+[node name="CurrentCharacters" type="Node" parent="."]
+
+[node name="Heros" type="Node" parent="."]
+
+[node name="ManAtArms" type="Node" parent="Heros"]
+script = ExtResource("1_cnoye")
+display = ExtResource("2_e077i")
+strength = 3
+dex = 2
+wisdome = 1

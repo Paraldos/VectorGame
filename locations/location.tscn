@@ -1,10 +1,16 @@
-[gd_scene load_steps=4 format=3 uid="uid://cc0cyhphh8uyt"]
+[gd_scene load_steps=5 format=3 uid="uid://cc0cyhphh8uyt"]
 
-[ext_resource type="PackedScene" uid="uid://dcjan7d1i3xe2" path="res://charackters/man_at_arms.tscn" id="1_ek0rb"]
-[ext_resource type="PackedScene" uid="uid://byyowhfnxr165" path="res://charackters/archer.tscn" id="1_ucudy"]
-[ext_resource type="PackedScene" uid="uid://bcspfvue3s3g5" path="res://charackters/spearman.tscn" id="2_xygkr"]
+[ext_resource type="PackedScene" uid="uid://dcjan7d1i3xe2" path="res://displays/man_at_arms.tscn" id="1_ek0rb"]
+[ext_resource type="Texture2D" uid="uid://cc2lal72435nv" path="res://assets/backgrounds/dungeon.svg" id="1_gl3ft"]
+[ext_resource type="PackedScene" uid="uid://byyowhfnxr165" path="res://displays/archer.tscn" id="1_ucudy"]
+[ext_resource type="PackedScene" uid="uid://bcspfvue3s3g5" path="res://displays/spearman.tscn" id="2_xygkr"]
 
 [node name="Location" type="Node2D"]
+
+[node name="Background" type="TextureRect" parent="."]
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_gl3ft")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="."]
 

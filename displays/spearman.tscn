@@ -1,22 +1,14 @@
-[gd_scene load_steps=9 format=3 uid="uid://byyowhfnxr165"]
+[gd_scene load_steps=7 format=3 uid="uid://bcspfvue3s3g5"]
 
-[ext_resource type="PackedScene" uid="uid://dabowjnldpdcy" path="res://charackters/character_template.tscn" id="1_p7hbn"]
-[ext_resource type="Texture2D" uid="uid://kyu0s8hgspcj" path="res://assets/charackters/charackter.svg" id="2_c5u0i"]
+[ext_resource type="PackedScene" uid="uid://dabowjnldpdcy" path="res://displays/template/display_template.tscn" id="1_eo0rc"]
+[ext_resource type="Texture2D" uid="uid://kyu0s8hgspcj" path="res://assets/charackters/charackter.svg" id="2_5s7b6"]
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_in2e6"]
-atlas = ExtResource("2_c5u0i")
-region = Rect2(1768, 1128, 304, 736)
+[sub_resource type="AtlasTexture" id="AtlasTexture_5s7b6"]
+atlas = ExtResource("2_5s7b6")
+region = Rect2(1560, 16, 216, 1632)
 
-[sub_resource type="AtlasTexture" id="AtlasTexture_c5u0i"]
-atlas = ExtResource("2_c5u0i")
-region = Rect2(1808, 16, 352, 1072)
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_0rlk8"]
-atlas = ExtResource("2_c5u0i")
-region = Rect2(88, 560, 216, 216)
-
-[sub_resource type="Animation" id="Animation_c5u0i"]
-resource_name = "loop"
+[sub_resource type="Animation" id="Animation_5s7b6"]
+resource_name = "Idle"
 loop_mode = 1
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -25,7 +17,7 @@ tracks/0/path = NodePath("Sprites/LeftArm:position")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.46666667),
+"times": PackedFloat32Array(0, 0.5),
 "transitions": PackedFloat32Array(-2, -2),
 "update": 0,
 "values": [Vector2(262.66672, 161.33327), Vector2(262.667, 171.333)]
@@ -37,10 +29,10 @@ tracks/1/path = NodePath("Sprites/LeftHand:position")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(0, 0.46666667),
-"transitions": PackedFloat32Array(-2, -2),
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(-2),
 "update": 0,
-"values": [Vector2(373.3333, 533.33325), Vector2(373.333, 558.333)]
+"values": [Vector2(533.3334, 853.3333)]
 }
 tracks/2/type = "value"
 tracks/2/imported = false
@@ -49,7 +41,7 @@ tracks/2/path = NodePath("Sprites/Head:position")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
-"times": PackedFloat32Array(0, 0.46666667),
+"times": PackedFloat32Array(0, 0.5),
 "transitions": PackedFloat32Array(-2, -2),
 "update": 0,
 "values": [Vector2(-4.0000405, 1.3332621), Vector2(-4, 11.333)]
@@ -61,7 +53,7 @@ tracks/3/path = NodePath("Sprites/Helmet:position")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
-"times": PackedFloat32Array(0, 0.46666667),
+"times": PackedFloat32Array(0, 0.5),
 "transitions": PackedFloat32Array(-2, -2),
 "update": 0,
 "values": [Vector2(-4.0000405, -158.6667), Vector2(-4, -148.667)]
@@ -73,7 +65,7 @@ tracks/4/path = NodePath("Sprites/RightArm:position")
 tracks/4/interp = 1
 tracks/4/loop_wrap = true
 tracks/4/keys = {
-"times": PackedFloat32Array(0, 0.46666667),
+"times": PackedFloat32Array(0, 0.5),
 "transitions": PackedFloat32Array(-2, -2),
 "update": 0,
 "values": [Vector2(-324.00003, 161.33327), Vector2(-324, 171.333)]
@@ -85,13 +77,37 @@ tracks/5/path = NodePath("Sprites/RightHand:position")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
 tracks/5/keys = {
-"times": PackedFloat32Array(0, 0.46666667),
+"times": PackedFloat32Array(0, 0.5),
 "transitions": PackedFloat32Array(-2, -2),
 "update": 0,
-"values": [Vector2(-266.66666, 479.99997), Vector2(-266.667, 500)]
+"values": [Vector2(-266.66666, 533.3333), Vector2(-266.667, 553.333)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Sprites/LeftArm:rotation")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 0.49),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [-1.6719276, -1.6929693744344996]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Sprites/LeftHand:rotation")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.12384367]
 }
 
-[sub_resource type="Animation" id="Animation_0rlk8"]
+[sub_resource type="Animation" id="Animation_34ad4"]
 length = 0.001
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -115,7 +131,7 @@ tracks/1/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Vector2(373.3333, 533.33325)]
+"values": [Vector2(586.6667, 853.3333)]
 }
 tracks/2/type = "value"
 tracks/2/imported = false
@@ -163,34 +179,52 @@ tracks/5/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Vector2(-266.66666, 479.99997)]
+"values": [Vector2(-266.66666, 533.3333)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("Sprites/LeftArm:rotation")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [-1.6719276]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("Sprites/LeftHand:rotation")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.12384367]
 }
 
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_in2e6"]
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_34ad4"]
 _data = {
-&"RESET": SubResource("Animation_0rlk8"),
-&"loop": SubResource("Animation_c5u0i")
+&"Idle": SubResource("Animation_5s7b6"),
+&"RESET": SubResource("Animation_34ad4")
 }
 
-[node name="Archer" instance=ExtResource("1_p7hbn")]
+[node name="Spearman" instance=ExtResource("1_eo0rc")]
 
-[node name="Quiver" type="Sprite2D" parent="Sprites" index="0"]
-position = Vector2(-320, 160)
-rotation = -0.54550874
-texture = SubResource("AtlasTexture_in2e6")
+[node name="LeftArm" parent="Sprites" index="1"]
+rotation = -1.6719276
 
-[node name="LeftHand" parent="Sprites" index="3"]
-position = Vector2(373.3333, 533.33325)
-rotation = 1.0590435
-texture = SubResource("AtlasTexture_c5u0i")
-offset = Vector2(-75, 0)
+[node name="LeftHand" parent="Sprites" index="2"]
+position = Vector2(586.6667, 853.3333)
+rotation = 0.12384367
+texture = SubResource("AtlasTexture_5s7b6")
+offset = Vector2(0, -780)
 
-[node name="RightHand" parent="Sprites" index="10"]
-position = Vector2(-266.66666, 479.99997)
-texture = SubResource("AtlasTexture_0rlk8")
-
-[node name="AnimationPlayer" parent="Sprites" index="11"]
+[node name="AnimationPlayer" parent="Sprites" index="10"]
 libraries = {
-&"": SubResource("AnimationLibrary_in2e6")
+&"": SubResource("AnimationLibrary_34ad4")
 }
-autoplay = "loop"
+autoplay = "Idle"
