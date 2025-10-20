@@ -1,16 +1,14 @@
-[gd_scene load_steps=5 format=3 uid="uid://cc0cyhphh8uyt"]
+[gd_scene load_steps=3 format=3 uid="uid://cc0cyhphh8uyt"]
 
-[ext_resource type="PackedScene" uid="uid://dcjan7d1i3xe2" path="res://displays/man_at_arms.tscn" id="1_ek0rb"]
-[ext_resource type="Texture2D" uid="uid://cc2lal72435nv" path="res://assets/backgrounds/dungeon.svg" id="1_gl3ft"]
-[ext_resource type="PackedScene" uid="uid://byyowhfnxr165" path="res://displays/archer.tscn" id="1_ucudy"]
-[ext_resource type="PackedScene" uid="uid://bcspfvue3s3g5" path="res://displays/spearman.tscn" id="2_xygkr"]
+[ext_resource type="Texture2D" uid="uid://cc2lal72435nv" path="res://assets/backgrounds/dungeon.svg" id="1_kr67w"]
+[ext_resource type="PackedScene" uid="uid://d3ga284vi5ewu" path="res://locations/templates/slot.tscn" id="2_7kufo"]
 
 [node name="Location" type="Node2D"]
 
 [node name="Background" type="TextureRect" parent="."]
 offset_right = 40.0
 offset_bottom = 40.0
-texture = ExtResource("1_gl3ft")
+texture = ExtResource("1_kr67w")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="."]
 
@@ -20,7 +18,8 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_constants/margin_left = 25
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 100
 theme_override_constants/margin_right = 25
 
 [node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/MarginContainer"]
@@ -39,37 +38,35 @@ layout_mode = 2
 [node name="LeftH" type="HBoxContainer" parent="CanvasLayer/MarginContainer/HBoxContainer/LeftV"]
 layout_mode = 2
 size_flags_horizontal = 3
+size_flags_vertical = 3
+alignment = 1
 
 [node name="Control3" type="Control" parent="CanvasLayer/MarginContainer/HBoxContainer/LeftV/LeftH"]
 layout_mode = 2
 size_flags_horizontal = 6
 size_flags_vertical = 4
 
-[node name="Slot" type="Node2D" parent="CanvasLayer/MarginContainer/HBoxContainer/LeftV/LeftH/Control3"]
+[node name="Slot" parent="CanvasLayer/MarginContainer/HBoxContainer/LeftV/LeftH/Control3" instance=ExtResource("2_7kufo")]
 z_index = 2
-position = Vector2(0, 30)
-
-[node name="Archer" parent="CanvasLayer/MarginContainer/HBoxContainer/LeftV/LeftH/Control3/Slot" instance=ExtResource("1_ucudy")]
+position = Vector2(0, 40)
 
 [node name="Control2" type="Control" parent="CanvasLayer/MarginContainer/HBoxContainer/LeftV/LeftH"]
 layout_mode = 2
 size_flags_horizontal = 6
 size_flags_vertical = 4
 
-[node name="Slot" type="Node2D" parent="CanvasLayer/MarginContainer/HBoxContainer/LeftV/LeftH/Control2"]
+[node name="Slot" parent="CanvasLayer/MarginContainer/HBoxContainer/LeftV/LeftH/Control2" instance=ExtResource("2_7kufo")]
 z_index = 1
-
-[node name="ManAtArms" parent="CanvasLayer/MarginContainer/HBoxContainer/LeftV/LeftH/Control2/Slot" instance=ExtResource("1_ek0rb")]
+index = 1
 
 [node name="Control" type="Control" parent="CanvasLayer/MarginContainer/HBoxContainer/LeftV/LeftH"]
 layout_mode = 2
 size_flags_horizontal = 6
 size_flags_vertical = 4
 
-[node name="Slot" type="Node2D" parent="CanvasLayer/MarginContainer/HBoxContainer/LeftV/LeftH/Control"]
-position = Vector2(0, -30)
-
-[node name="Spearman" parent="CanvasLayer/MarginContainer/HBoxContainer/LeftV/LeftH/Control/Slot" instance=ExtResource("2_xygkr")]
+[node name="Slot" parent="CanvasLayer/MarginContainer/HBoxContainer/LeftV/LeftH/Control" instance=ExtResource("2_7kufo")]
+position = Vector2(0, -40)
+index = 2
 
 [node name="Center" type="Control" parent="CanvasLayer/MarginContainer/HBoxContainer"]
 layout_mode = 2
@@ -90,32 +87,29 @@ layout_mode = 2
 size_flags_horizontal = 6
 size_flags_vertical = 4
 
-[node name="Slot" type="Node2D" parent="CanvasLayer/MarginContainer/HBoxContainer/RightV/RightH/Control4"]
-position = Vector2(0, -30)
+[node name="Slot" parent="CanvasLayer/MarginContainer/HBoxContainer/RightV/RightH/Control4" instance=ExtResource("2_7kufo")]
+position = Vector2(0, -40)
 scale = Vector2(-1, 1)
-
-[node name="ManAtArms" parent="CanvasLayer/MarginContainer/HBoxContainer/RightV/RightH/Control4/Slot" instance=ExtResource("1_ek0rb")]
+index = 3
 
 [node name="Control5" type="Control" parent="CanvasLayer/MarginContainer/HBoxContainer/RightV/RightH"]
 layout_mode = 2
 size_flags_horizontal = 6
 size_flags_vertical = 4
 
-[node name="Slot" type="Node2D" parent="CanvasLayer/MarginContainer/HBoxContainer/RightV/RightH/Control5"]
+[node name="Slot" parent="CanvasLayer/MarginContainer/HBoxContainer/RightV/RightH/Control5" instance=ExtResource("2_7kufo")]
 scale = Vector2(-1, 1)
-
-[node name="ManAtArms2" parent="CanvasLayer/MarginContainer/HBoxContainer/RightV/RightH/Control5/Slot" instance=ExtResource("1_ek0rb")]
+index = 4
 
 [node name="Control6" type="Control" parent="CanvasLayer/MarginContainer/HBoxContainer/RightV/RightH"]
 layout_mode = 2
 size_flags_horizontal = 6
 size_flags_vertical = 4
 
-[node name="Slot" type="Node2D" parent="CanvasLayer/MarginContainer/HBoxContainer/RightV/RightH/Control6"]
-position = Vector2(0, 30)
+[node name="Slot" parent="CanvasLayer/MarginContainer/HBoxContainer/RightV/RightH/Control6" instance=ExtResource("2_7kufo")]
+position = Vector2(0, 40)
 scale = Vector2(-1, 1)
-
-[node name="ManAtArms3" parent="CanvasLayer/MarginContainer/HBoxContainer/RightV/RightH/Control6/Slot" instance=ExtResource("1_ek0rb")]
+index = 5
 
 [node name="Control" type="Control" parent="CanvasLayer/MarginContainer/HBoxContainer/RightV"]
 visible = false

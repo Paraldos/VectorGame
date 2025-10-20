@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://d3ga284vi5ewu"]
+
+[ext_resource type="Script" uid="uid://cmhkel2kc2xjc" path="res://locations/templates/slot.gd" id="1_e5bjq"]
+
+[node name="Slot" type="Node2D"]
+script = ExtResource("1_e5bjq")

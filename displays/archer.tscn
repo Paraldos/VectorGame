@@ -190,6 +190,7 @@ texture = SubResource("AtlasTexture_c5u0i")
 offset = Vector2(-75, 0)
 
 [node name="Helmet" parent="Sprites" index="8"]
+rotation = -0.09708462
 texture = SubResource("AtlasTexture_nlbg0")
 
 [node name="RightHand" parent="Sprites" index="10"]

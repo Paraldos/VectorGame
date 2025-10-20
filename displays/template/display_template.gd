@@ -3,10 +3,14 @@ extends Node2D
 @onready var pointer: Node2D = %pointer
 @onready var button: Button = %Button
 var selected = false
+var slot_index
+var character
+var hero = false
 
 func _ready() -> void:
 	SignalManager.charakter_selected.connect(_on_charakter_selected)
 	pointer.visible = false
+	hero = slot_index <= 2
 
 func _on_charakter_selected():
 	selected = false

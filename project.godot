@@ -11,13 +11,14 @@ config_version=5
 [application]
 
 config/name="VectorGame"
-run/main_scene="uid://cc0cyhphh8uyt"
+run/main_scene="uid://c2n88uste8v8w"
 config/features=PackedStringArray("4.5", "GL Compatibility")
 config/icon="res://icon.svg"
 
 [autoload]
 
 SignalManager="*res://globals/SignalManager.gd"
+CharacterManager="*res://globals/character_manager/character_manager.tscn"
 
 [display]
 
