@@ -1,11 +1,6 @@
-[gd_scene load_steps=7 format=3 uid="uid://dcjan7d1i3xe2"]
+[gd_scene load_steps=5 format=3 uid="uid://dcjan7d1i3xe2"]
 
 [ext_resource type="PackedScene" uid="uid://dabowjnldpdcy" path="res://charackters/character_template.tscn" id="1_itlrk"]
-[ext_resource type="Texture2D" uid="uid://kyu0s8hgspcj" path="res://assets/charackters/charackter.svg" id="2_hyfpt"]
-
-[sub_resource type="AtlasTexture" id="AtlasTexture_b2oos"]
-atlas = ExtResource("2_hyfpt")
-region = Rect2(1128, 16, 312, 960)
 
 [sub_resource type="Animation" id="Animation_itlrk"]
 resource_name = "idle"
@@ -13,74 +8,74 @@ loop_mode = 1
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("LeftArm:position")
+tracks/0/path = NodePath("Sprites/LeftArm:position")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
 "times": PackedFloat32Array(0, 0.5),
-"transitions": PackedFloat32Array(1, -2),
+"transitions": PackedFloat32Array(-2, -2),
 "update": 0,
-"values": [Vector2(266.66675, 160), Vector2(266.667, 175)]
+"values": [Vector2(262.66672, 161.33327), Vector2(262.667, 176.333)]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("LeftHand:position")
+tracks/1/path = NodePath("Sprites/LeftHand:position")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
 "times": PackedFloat32Array(0, 0.5),
-"transitions": PackedFloat32Array(1, -2),
+"transitions": PackedFloat32Array(-2, -2),
 "update": 0,
-"values": [Vector2(279.99997, 519.99994), Vector2(280, 535)]
+"values": [Vector2(373.3333, 479.99997), Vector2(373.333, 505)]
 }
 tracks/2/type = "value"
 tracks/2/imported = false
 tracks/2/enabled = true
-tracks/2/path = NodePath("Head:position")
+tracks/2/path = NodePath("Sprites/Head:position")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
 "times": PackedFloat32Array(0, 0.5),
-"transitions": PackedFloat32Array(1, -2),
+"transitions": PackedFloat32Array(-2, -2),
 "update": 0,
-"values": [Vector2(0, 0), Vector2(0, 10)]
+"values": [Vector2(-4.0000405, 1.3332621), Vector2(-4, 11.333)]
 }
 tracks/3/type = "value"
 tracks/3/imported = false
 tracks/3/enabled = true
-tracks/3/path = NodePath("Helmet:position")
+tracks/3/path = NodePath("Sprites/Helmet:position")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
 "times": PackedFloat32Array(0, 0.5),
-"transitions": PackedFloat32Array(1, -2),
+"transitions": PackedFloat32Array(-2, -2),
 "update": 0,
-"values": [Vector2(0, -159.99997), Vector2(0, -150)]
+"values": [Vector2(-4.0000405, -158.6667), Vector2(-4, -148.667)]
 }
 tracks/4/type = "value"
 tracks/4/imported = false
 tracks/4/enabled = true
-tracks/4/path = NodePath("RightArm:position")
+tracks/4/path = NodePath("Sprites/RightArm:position")
 tracks/4/interp = 1
 tracks/4/loop_wrap = true
 tracks/4/keys = {
 "times": PackedFloat32Array(0, 0.5),
-"transitions": PackedFloat32Array(1, -2),
+"transitions": PackedFloat32Array(-2, -2),
 "update": 0,
-"values": [Vector2(-320, 160), Vector2(-320, 165)]
+"values": [Vector2(-324.00003, 161.33327), Vector2(-324, 171.333)]
 }
 tracks/5/type = "value"
 tracks/5/imported = false
 tracks/5/enabled = true
-tracks/5/path = NodePath("RightHand:position")
+tracks/5/path = NodePath("Sprites/RightHand:position")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
 tracks/5/keys = {
 "times": PackedFloat32Array(0, 0.5),
-"transitions": PackedFloat32Array(1, -2),
+"transitions": PackedFloat32Array(-2, -2),
 "update": 0,
-"values": [Vector2(-240, 480), Vector2(-240, 500)]
+"values": [Vector2(-266.66666, 533.3333), Vector2(-266.667, 553.333)]
 }
 
 [sub_resource type="Animation" id="Animation_hyfpt"]
@@ -88,74 +83,74 @@ length = 0.001
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("LeftArm:position")
+tracks/0/path = NodePath("Sprites/LeftArm:position")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Vector2(266.66675, 160)]
+"values": [Vector2(262.66672, 161.33327)]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
 tracks/1/enabled = true
-tracks/1/path = NodePath("LeftHand:position")
+tracks/1/path = NodePath("Sprites/LeftHand:position")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Vector2(279.99997, 519.99994)]
+"values": [Vector2(373.3333, 479.99997)]
 }
 tracks/2/type = "value"
 tracks/2/imported = false
 tracks/2/enabled = true
-tracks/2/path = NodePath("Head:position")
+tracks/2/path = NodePath("Sprites/Head:position")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Vector2(0, 0)]
+"values": [Vector2(-4.0000405, 1.3332621)]
 }
 tracks/3/type = "value"
 tracks/3/imported = false
 tracks/3/enabled = true
-tracks/3/path = NodePath("Helmet:position")
+tracks/3/path = NodePath("Sprites/Helmet:position")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Vector2(0, -159.99997)]
+"values": [Vector2(-4.0000405, -158.6667)]
 }
 tracks/4/type = "value"
 tracks/4/imported = false
 tracks/4/enabled = true
-tracks/4/path = NodePath("RightArm:position")
+tracks/4/path = NodePath("Sprites/RightArm:position")
 tracks/4/interp = 1
 tracks/4/loop_wrap = true
 tracks/4/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Vector2(-320, 160)]
+"values": [Vector2(-324.00003, 161.33327)]
 }
 tracks/5/type = "value"
 tracks/5/imported = false
 tracks/5/enabled = true
-tracks/5/path = NodePath("RightHand:position")
+tracks/5/path = NodePath("Sprites/RightHand:position")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
 tracks/5/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Vector2(-240, 480)]
+"values": [Vector2(-266.66666, 533.3333)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_b2oos"]
@@ -165,12 +160,15 @@ _data = {
 }
 
 [node name="ManAtArms" instance=ExtResource("1_itlrk")]
-scale = Vector2(0.15, 0.15)
 
-[node name="LeftHand" parent="." index="2"]
-texture = SubResource("AtlasTexture_b2oos")
+[node name="LeftArm" parent="Sprites" index="1"]
+rotation = -0.33914173
 
-[node name="AnimationPlayer" parent="." index="10"]
+[node name="LeftHand" parent="Sprites" index="2"]
+position = Vector2(373.3333, 479.99997)
+rotation = 0.7977655
+
+[node name="AnimationPlayer" parent="Sprites" index="10"]
 libraries = {
 &"": SubResource("AnimationLibrary_b2oos")
 }
