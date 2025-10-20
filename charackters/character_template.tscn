@@ -1,0 +1,95 @@
+[gd_scene load_steps=11 format=3 uid="uid://dabowjnldpdcy"]
+
+[ext_resource type="Texture2D" uid="uid://kyu0s8hgspcj" path="res://assets/charackters/charackter.svg" id="1_bxg3b"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bxg3b"]
+atlas = ExtResource("1_bxg3b")
+region = Rect2(32, 1768, 880, 240)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ppyx1"]
+atlas = ExtResource("1_bxg3b")
+region = Rect2(72, 72, 256, 440)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_85qyc"]
+atlas = ExtResource("1_bxg3b")
+region = Rect2(1128, 16, 312, 960)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7msas"]
+atlas = ExtResource("1_bxg3b")
+region = Rect2(448, 1432, 272, 288)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g4b6n"]
+atlas = ExtResource("1_bxg3b")
+region = Rect2(752, 1432, 272, 288)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xygkr"]
+atlas = ExtResource("1_bxg3b")
+region = Rect2(448, 600, 576, 352)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ucudy"]
+atlas = ExtResource("1_bxg3b")
+region = Rect2(448, 976, 576, 448)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gl3ft"]
+atlas = ExtResource("1_bxg3b")
+region = Rect2(408, 32, 656, 536)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sd4at"]
+atlas = ExtResource("1_bxg3b")
+region = Rect2(1056, 1016, 472, 488)
+
+[node name="Charakter" type="Node2D"]
+scale = Vector2(0.15, 0.15)
+
+[node name="Shadow" type="Sprite2D" parent="."]
+position = Vector2(0, 853.334)
+texture = SubResource("AtlasTexture_bxg3b")
+
+[node name="LeftArm" type="Sprite2D" parent="."]
+position = Vector2(266.66675, 160)
+scale = Vector2(0.99999994, 0.99999994)
+texture = SubResource("AtlasTexture_ppyx1")
+offset = Vector2(0, 100)
+
+[node name="LeftHand" type="Sprite2D" parent="."]
+position = Vector2(279.99997, 519.99994)
+rotation = 1.0882072
+scale = Vector2(0.99999976, 0.99999976)
+texture = SubResource("AtlasTexture_85qyc")
+offset = Vector2(0, -300)
+
+[node name="LeftLeg" type="Sprite2D" parent="."]
+position = Vector2(-151.99998, 712)
+scale = Vector2(0.99999994, 0.99999994)
+texture = SubResource("AtlasTexture_7msas")
+
+[node name="RightLeg" type="Sprite2D" parent="."]
+position = Vector2(151.99998, 712)
+scale = Vector2(0.99999994, 0.99999994)
+texture = SubResource("AtlasTexture_g4b6n")
+
+[node name="Head" type="Sprite2D" parent="."]
+scale = Vector2(0.99999994, 0.99999994)
+texture = SubResource("AtlasTexture_xygkr")
+
+[node name="Torso" type="Sprite2D" parent="."]
+position = Vector2(0, 384)
+texture = SubResource("AtlasTexture_ucudy")
+
+[node name="Helmet" type="Sprite2D" parent="."]
+position = Vector2(0, -159.99997)
+scale = Vector2(0.9999998, 0.9999998)
+texture = SubResource("AtlasTexture_gl3ft")
+
+[node name="RightArm" type="Sprite2D" parent="."]
+position = Vector2(-320, 160)
+scale = Vector2(0.99999994, 0.99999994)
+texture = SubResource("AtlasTexture_ppyx1")
+offset = Vector2(0, 100)
+
+[node name="RightHand" type="Sprite2D" parent="."]
+position = Vector2(-240, 480)
+scale = Vector2(0.99999994, 0.99999994)
+texture = SubResource("AtlasTexture_sd4at")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
