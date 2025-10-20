@@ -14,8 +14,8 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_constants/margin_left = 15
-theme_override_constants/margin_right = 15
+theme_override_constants/margin_left = 25
+theme_override_constants/margin_right = 25
 
 [node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/MarginContainer"]
 layout_mode = 2
@@ -41,7 +41,7 @@ size_flags_vertical = 4
 
 [node name="Slot" type="Node2D" parent="CanvasLayer/MarginContainer/HBoxContainer/LeftV/LeftH/Control3"]
 z_index = 2
-position = Vector2(0, 15)
+position = Vector2(0, 30)
 
 [node name="Archer" parent="CanvasLayer/MarginContainer/HBoxContainer/LeftV/LeftH/Control3/Slot" instance=ExtResource("1_ucudy")]
 
@@ -52,9 +52,8 @@ size_flags_vertical = 4
 
 [node name="Slot" type="Node2D" parent="CanvasLayer/MarginContainer/HBoxContainer/LeftV/LeftH/Control2"]
 z_index = 1
-position = Vector2(0, -15)
 
-[node name="Spearman" parent="CanvasLayer/MarginContainer/HBoxContainer/LeftV/LeftH/Control2/Slot" instance=ExtResource("2_xygkr")]
+[node name="ManAtArms" parent="CanvasLayer/MarginContainer/HBoxContainer/LeftV/LeftH/Control2/Slot" instance=ExtResource("1_ek0rb")]
 
 [node name="Control" type="Control" parent="CanvasLayer/MarginContainer/HBoxContainer/LeftV/LeftH"]
 layout_mode = 2
@@ -62,9 +61,9 @@ size_flags_horizontal = 6
 size_flags_vertical = 4
 
 [node name="Slot" type="Node2D" parent="CanvasLayer/MarginContainer/HBoxContainer/LeftV/LeftH/Control"]
-position = Vector2(0, -45)
+position = Vector2(0, -30)
 
-[node name="ManAtArms" parent="CanvasLayer/MarginContainer/HBoxContainer/LeftV/LeftH/Control/Slot" instance=ExtResource("1_ek0rb")]
+[node name="Spearman" parent="CanvasLayer/MarginContainer/HBoxContainer/LeftV/LeftH/Control/Slot" instance=ExtResource("2_xygkr")]
 
 [node name="Center" type="Control" parent="CanvasLayer/MarginContainer/HBoxContainer"]
 layout_mode = 2
@@ -86,7 +85,7 @@ size_flags_horizontal = 6
 size_flags_vertical = 4
 
 [node name="Slot" type="Node2D" parent="CanvasLayer/MarginContainer/HBoxContainer/RightV/RightH/Control4"]
-position = Vector2(0, -45)
+position = Vector2(0, -30)
 scale = Vector2(-1, 1)
 
 [node name="ManAtArms" parent="CanvasLayer/MarginContainer/HBoxContainer/RightV/RightH/Control4/Slot" instance=ExtResource("1_ek0rb")]
@@ -97,10 +96,9 @@ size_flags_horizontal = 6
 size_flags_vertical = 4
 
 [node name="Slot" type="Node2D" parent="CanvasLayer/MarginContainer/HBoxContainer/RightV/RightH/Control5"]
-position = Vector2(0, -15)
 scale = Vector2(-1, 1)
 
-[node name="ManAtArms" parent="CanvasLayer/MarginContainer/HBoxContainer/RightV/RightH/Control5/Slot" instance=ExtResource("1_ek0rb")]
+[node name="ManAtArms2" parent="CanvasLayer/MarginContainer/HBoxContainer/RightV/RightH/Control5/Slot" instance=ExtResource("1_ek0rb")]
 
 [node name="Control6" type="Control" parent="CanvasLayer/MarginContainer/HBoxContainer/RightV/RightH"]
 layout_mode = 2
@@ -108,10 +106,10 @@ size_flags_horizontal = 6
 size_flags_vertical = 4
 
 [node name="Slot" type="Node2D" parent="CanvasLayer/MarginContainer/HBoxContainer/RightV/RightH/Control6"]
-position = Vector2(0, 15)
+position = Vector2(0, 30)
 scale = Vector2(-1, 1)
 
-[node name="ManAtArms" parent="CanvasLayer/MarginContainer/HBoxContainer/RightV/RightH/Control6/Slot" instance=ExtResource("1_ek0rb")]
+[node name="ManAtArms3" parent="CanvasLayer/MarginContainer/HBoxContainer/RightV/RightH/Control6/Slot" instance=ExtResource("1_ek0rb")]
 
 [node name="Control" type="Control" parent="CanvasLayer/MarginContainer/HBoxContainer/RightV"]
 visible = false

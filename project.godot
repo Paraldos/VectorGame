@@ -15,6 +15,10 @@ run/main_scene="uid://cc0cyhphh8uyt"
 config/features=PackedStringArray("4.5", "GL Compatibility")
 config/icon="res://icon.svg"
 
+[autoload]
+
+SignalManager="*res://globals/SignalManager.gd"
+
 [display]
 
 window/stretch/mode="canvas_items"
