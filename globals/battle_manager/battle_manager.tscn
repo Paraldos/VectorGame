@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bjy0ksn8fglqo"]
+
+[ext_resource type="Script" uid="uid://b01wp7f02n3fl" path="res://globals/battle_manager/battle_manager.gd" id="1_5lixd"]
+
+[node name="BattleManager" type="Node"]
+script = ExtResource("1_5lixd")

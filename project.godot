@@ -19,6 +19,7 @@ config/icon="res://icon.svg"
 
 SignalManager="*res://globals/SignalManager.gd"
 CharacterManager="*res://globals/character_manager/character_manager.tscn"
+BattleManager="*res://globals/battle_manager/battle_manager.tscn"
 
 [display]
 
@@ -27,5 +28,4 @@ window/stretch/aspect="keep_height"
 
 [rendering]
 
-renderer/rendering_method="gl_compatibility"
-renderer/rendering_method.mobile="gl_compatibility"
+textures/lossless_compression/force_png=true

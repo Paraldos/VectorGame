@@ -1,10 +1,11 @@
-[gd_scene load_steps=6 format=3 uid="uid://c7ot66mbdouvt"]
+[gd_scene load_steps=7 format=3 uid="uid://c7ot66mbdouvt"]
 
 [ext_resource type="Script" uid="uid://dc5wmq2s27ij3" path="res://globals/character_manager/character.gd" id="1_cnoye"]
 [ext_resource type="Script" uid="uid://dpmwmffuyawxo" path="res://globals/character_manager/character_manager.gd" id="1_f1s6s"]
 [ext_resource type="PackedScene" uid="uid://dcjan7d1i3xe2" path="res://displays/man_at_arms.tscn" id="2_e077i"]
 [ext_resource type="PackedScene" uid="uid://byyowhfnxr165" path="res://displays/archer.tscn" id="3_3k2r8"]
 [ext_resource type="PackedScene" uid="uid://bcspfvue3s3g5" path="res://displays/spearman.tscn" id="4_f1s6s"]
+[ext_resource type="Script" uid="uid://0cn3nsbke5wq" path="res://globals/character_manager/action.gd" id="6_o1dog"]
 
 [node name="CharacterManager" type="Node"]
 script = ExtResource("1_f1s6s")
@@ -12,77 +13,55 @@ script = ExtResource("1_f1s6s")
 [node name="CurrentCharacters" type="Node" parent="."]
 unique_name_in_owner = true
 
-[node name="ManAtArms" type="Node" parent="CurrentCharacters"]
+[node name="ManAtArms" type="Node" parent="CurrentCharacters" node_paths=PackedStringArray("actions")]
 script = ExtResource("1_cnoye")
 display = ExtResource("2_e077i")
 strength = 3
 dex = 2
 wisdome = 1
-
-[node name="Archer" type="Node" parent="CurrentCharacters"]
-script = ExtResource("1_cnoye")
-display = ExtResource("3_3k2r8")
-strength = 2
-dex = 3
-wisdome = 1
-slot_index = 1
-metadata/_custom_type_script = "uid://dc5wmq2s27ij3"
-
-[node name="Spearman" type="Node" parent="CurrentCharacters"]
-script = ExtResource("1_cnoye")
-display = ExtResource("4_f1s6s")
-strength = 2
-dex = 2
-wisdome = 2
 slot_index = 2
-metadata/_custom_type_script = "uid://dc5wmq2s27ij3"
+actions = [NodePath("../../Actions/Bonk")]
 
-[node name="ManAtArms2" type="Node" parent="CurrentCharacters"]
+[node name="ManAtArms2" type="Node" parent="CurrentCharacters" node_paths=PackedStringArray("actions")]
 script = ExtResource("1_cnoye")
 display = ExtResource("2_e077i")
 strength = 3
 dex = 2
 wisdome = 1
 slot_index = 3
-
-[node name="ManAtArms3" type="Node" parent="CurrentCharacters"]
-script = ExtResource("1_cnoye")
-display = ExtResource("2_e077i")
-strength = 3
-dex = 2
-wisdome = 1
-slot_index = 4
-
-[node name="ManAtArms4" type="Node" parent="CurrentCharacters"]
-script = ExtResource("1_cnoye")
-display = ExtResource("2_e077i")
-strength = 3
-dex = 2
-wisdome = 1
-slot_index = 5
+actions = [NodePath("../../Actions/Bonk")]
 
 [node name="Heros" type="Node" parent="."]
 unique_name_in_owner = true
 
-[node name="ManAtArms" type="Node" parent="Heros"]
+[node name="ManAtArms" type="Node" parent="Heros" node_paths=PackedStringArray("actions")]
 script = ExtResource("1_cnoye")
 display = ExtResource("2_e077i")
 strength = 3
 dex = 2
 wisdome = 1
+actions = [NodePath("../../Actions/Bonk")]
 
-[node name="Archer" type="Node" parent="Heros"]
+[node name="Archer" type="Node" parent="Heros" node_paths=PackedStringArray("actions")]
 script = ExtResource("1_cnoye")
 display = ExtResource("3_3k2r8")
 strength = 2
 dex = 3
 wisdome = 1
+actions = [NodePath("../../Actions/Bonk")]
 metadata/_custom_type_script = "uid://dc5wmq2s27ij3"
 
-[node name="Spearman" type="Node" parent="Heros"]
+[node name="Spearman" type="Node" parent="Heros" node_paths=PackedStringArray("actions")]
 script = ExtResource("1_cnoye")
 display = ExtResource("4_f1s6s")
 strength = 2
 dex = 2
 wisdome = 2
+actions = [NodePath("../../Actions/Bonk")]
 metadata/_custom_type_script = "uid://dc5wmq2s27ij3"
+
+[node name="Actions" type="Node" parent="."]
+
+[node name="Bonk" type="Node" parent="Actions"]
+script = ExtResource("6_o1dog")
+title = "Bonk"
